@@ -33,10 +33,10 @@ ENV/
 *.swo
 *~
 
-# Data files (optional - uncomment if you don't want to track data)
-# data/
-# *.csv
-# *.json
+# Data files (do not track generated data)
+data/
+*.csv
+*.json
 
 # Environment variables
 .env
